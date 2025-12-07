@@ -1,0 +1,25 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "InvestSuite: Server",
+            "request": "launch",
+            "type": "dart",
+            "program": "bin/server.dart",
+            "args": []
+        },
+        {
+            "name": "InvestSuite: Mobile App",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main.dart",
+            "flutterMode": "debug"
+        }
+    ],
+    "compounds": [
+        {
+            "name": "InvestSuite: Full Stack",
+            "configurations": ["InvestSuite: Server", "InvestSuite: Mobile App"]
+        }
+    ]
+}

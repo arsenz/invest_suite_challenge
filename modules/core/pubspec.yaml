@@ -1,0 +1,19 @@
+name: core
+environment:
+  sdk: ^3.8.0
+resolution: workspace
+dependencies:
+  auto_route: ^10.2.0
+  flutter_bloc: ^9.1.1
+  grpc: ^5.0.0
+  injectable: ^2.5.2
+  freezed: ^3.2.3
+  freezed_annotation: ^3.1.0
+  protobuf: ^5.1.0
+  fixnum: ^1.1.1
+  flutter:
+    sdk: flutter
+dev_dependencies:
+  auto_route_generator: ^10.2.5
+  build_runner: ^2.10.1
+  injectable_generator: ^2.9.0

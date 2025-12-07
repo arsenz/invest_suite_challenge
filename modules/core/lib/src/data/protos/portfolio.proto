@@ -1,0 +1,60 @@
+syntax = "proto3";
+
+package portfolio;
+
+// Represents a single financial asset (Stock, ETF, etc.)
+message Asset {
+  string id = 1;
+  string symbol = 2;
+  string name = 3;
+  Money current_price = 4;
+  Money price_change_percentage = 5;
+  AssetType type = 6;
+}
+
+enum AssetType {
+  ASSET_TYPE_UNSPECIFIED = 0;
+  ASSET_TYPE_STOCK = 1;
+  ASSET_TYPE_ETF = 2;
+  ASSET_TYPE_CRYPTO = 3;
+}
+
+// Represents a historical data point for the chart
+message PricePoint {
+  int64 timestamp = 1; // Unix timestamp
+  Money value = 2;
+}
+
+
+
+message Money {
+  int64 amount = 1;    // stored in smallest units (e.g., cents)
+  int32 decimal_points = 2; // decimal points a number has (e.g. 10.23 => 2)
+  Currency currency = 3; // "USD", "EUR"
+}
+  
+enum Currency{
+  CURRENCY_UNSPECIFIED = 0;
+  CURRENCY_USD = 1;
+  CURRENCY_EUR = 2;
+}
+
+
+
+  
+// Response for the Portfolio Overview
+message PortfolioOverview {
+  Money total_balance = 1;
+  Money total_gain_loss = 2;
+  repeated Asset assets = 3;
+  repeated PricePoint histories = 4;
+}
+
+
+service PortfolioService {
+  rpc GetPortfolio (Empty) returns (PortfolioOverview);
+}
+
+message Empty {
+  
+}

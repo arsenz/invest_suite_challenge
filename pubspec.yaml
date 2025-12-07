@@ -1,0 +1,37 @@
+name: invest_suite_challenge
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+workspace:
+  - modules/core
+  - modules/chart
+  - packages/design_system
+dependencies:
+  auto_route: ^10.2.0
+  core: ^0.0.0
+  chart: ^0.0.0
+  design_system: ^0.0.0
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.1
+  get_it: ^8.0.5
+  injectable: ^2.5.2
+  fixnum: ^1.1.1
+  grpc: ^5.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.10.1
+  auto_route_generator: ^10.2.5
+  injectable_generator: ^2.9.0
+
+flutter:
+  uses-material-design: true
+
+
