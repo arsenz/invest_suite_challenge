@@ -2,7 +2,6 @@ import 'package:core/core.dart';
 import 'package:fl_chart/fl_chart.dart';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import 'package:core/src/data/protos/portfolio.pb.dart'; // Adjust path if needed
 part 'line_touch_data.dart';
 
 class InteractivePortfolioChart extends StatefulWidget {

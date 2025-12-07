@@ -7,6 +7,8 @@ class AppThemes {
     brightness: Brightness.light,
     primaryColor: const Color(0xFF0052CC), // Classic Bank Blue
     scaffoldBackgroundColor: const Color(0xFFF4F5F7), // Light Grey background
+    highlightColor: Colors.white,
+    focusColor: Color(0xFF172B4D),
     cardColor: Colors.white,
     dividerColor: Colors.grey.shade300,
     textTheme: GoogleFonts.interTextTheme(ThemeData.light().textTheme).apply(
@@ -22,7 +24,7 @@ class AppThemes {
       tertiary: const Color.fromARGB(255, 149, 180, 220),
     ),
     appBarTheme: const AppBarTheme(
-      backgroundColor: const Color(0xFFF4F5F7),
+      backgroundColor: Color(0xFFF4F5F7),
       foregroundColor: Color(0xFF172B4D),
       elevation: 0,
       centerTitle: false,
@@ -34,9 +36,10 @@ class AppThemes {
     brightness: Brightness.dark,
     primaryColor: const Color.fromRGBO(179, 228, 89, 1),
     scaffoldBackgroundColor: const Color.fromRGBO(1, 1, 1, 1),
-    cardColor: const Color.fromARGB(17, 17, 17, 1),
+    cardColor: const Color.fromARGB(103, 17, 17, 1),
     dividerColor: const Color.fromRGBO(179, 228, 89, 1),
-
+    focusColor: const Color.fromARGB(255, 17, 17, 1),
+    highlightColor: Colors.white,
     textTheme: GoogleFonts.rajdhaniTextTheme(
       ThemeData.dark().textTheme,
     ).apply(bodyColor: Colors.white, displayColor: Colors.white),
@@ -49,7 +52,7 @@ class AppThemes {
       error: Color(0xFFFF5252),
     ),
     appBarTheme: const AppBarTheme(
-      backgroundColor:  Color.fromRGBO(1, 1, 1, 1),
+      backgroundColor: Color.fromRGBO(1, 1, 1, 1),
       foregroundColor: Colors.white,
       elevation: 0,
       centerTitle: false,

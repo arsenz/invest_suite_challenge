@@ -1,4 +1,4 @@
 import 'package:flutter/material.dart';
 
-const headline = TextStyle(fontSize: 40, fontWeight: FontWeight.w900);
-const title = TextStyle(fontSize: 24, fontWeight: FontWeight.w700);
+const headlineStyle = TextStyle(fontSize: 40, fontWeight: FontWeight.w900);
+const titleStyle = TextStyle(fontSize: 24, fontWeight: FontWeight.w700);

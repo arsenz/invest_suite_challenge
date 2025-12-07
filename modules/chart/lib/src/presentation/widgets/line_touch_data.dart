@@ -10,18 +10,15 @@ LineTouchData lineTouchData(BuildContext context, String symbol) {
       return spotIndexes.map((spotIndex) {
         return TouchedSpotIndicatorData(
           // The Vertical Line
-          FlLine(
-            color: Theme.of(context).colorScheme.onPrimary,
-            strokeWidth: 1,
-          ),
+          FlLine(color: Theme.of(context).highlightColor, strokeWidth: 1),
           FlDotData(
             getDotPainter: (spot, percent, barData, index) {
               // The dot on the line
               return FlDotCirclePainter(
                 radius: 4,
-                color: Colors.white,
+                color: Theme.of(context).highlightColor,
                 strokeWidth: 2,
-                strokeColor: Theme.of(context).appBarTheme.foregroundColor ?? Colors.blue,
+                strokeColor: Theme.of(context).focusColor,
               );
             },
           ),
@@ -30,8 +27,8 @@ LineTouchData lineTouchData(BuildContext context, String symbol) {
     },
     touchTooltipData: LineTouchTooltipData(
       // The Tooltip Box
-      getTooltipColor: (_) =>
-          Theme.of(context).appBarTheme.foregroundColor ?? Colors.blue,
+      getTooltipColor: (_) => Theme.of(context).focusColor,
+      tooltipBorder: BorderSide(color: Theme.of(context).highlightColor),
       tooltipPadding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
       tooltipMargin: 16,
       getTooltipItems: (List<LineBarSpot> touchedBarSpots) {
